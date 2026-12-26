@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32">
+  <title>PinTheState</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F08A3C"/><stop offset="1" stop-color="#212191"/></linearGradient></defs>
+  <rect width="32" height="32" fill="#FAFAF8"/>
+  <g transform="translate(16 16) scale(0.8) translate(-16 -16)">
+    <path d="M16 2c-6 0-10.5 4.4-10.5 10.2C5.5 20 16 30 16 30s10.5-10 10.5-17.8C26.5 6.4 22 2 16 2z" fill="url(#g)"/>
+    <circle cx="16" cy="12.5" r="4" fill="#FAFAF8"/>
+  </g>
+</svg>
